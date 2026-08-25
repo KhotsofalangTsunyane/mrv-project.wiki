@@ -1,38 +1,5 @@
 # Architecture Overview
 
-## System Diagram
-┌─────────────────────────────────────────────────────────────┐
-│ REGULATOR (Government) │
-│ - Register facilities │
-│ - Add/remove verifiers │
-└─────────────────┬───────────────────┬─────────────────────┘
-│ │
-▼ ▼
-┌─────────────────┐ ┌──────────────────────┐
-│ Smart Contract │ │ Off-Chain Storage │
-│ EmissionsMRV.sol│ │ (IPFS or Database) │
-│ │ │ │
-│ - Facility │ │ - Full emissions │
-│ registry │ │ reports │
-│ - Record hashes │ │ - Supporting docs │
-│ - Verification │ │ - Sensor data │
-│ status │ │ │
-└─────────────────┘ └──────────────────────┘
-│ │
-│ │
-▼ ▼
-┌──────────────────────────────────────┐
-│ FACILITY (Manufacturer) │
-│ - Submit emission records │
-└──────────────────────────────────────┘
-│
-▼
-┌──────────────────────────────────────┐
-│ VERIFIER (Auditor) │
-│ - Verify records │
-└──────────────────────────────────────┘
-
-
 ## Core Components
 
 ### 1. Smart Contract (`EmissionsMRV.sol`)
