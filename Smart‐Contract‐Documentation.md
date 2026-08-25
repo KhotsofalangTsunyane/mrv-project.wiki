@@ -1,4 +1,4 @@
-# Smart Contract Documentation
+## Smart Contract Documentation
 
 ## Contract Overview
 
