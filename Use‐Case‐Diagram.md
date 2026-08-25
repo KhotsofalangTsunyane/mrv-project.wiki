@@ -2,7 +2,7 @@
 
 This diagram shows the different people (actors) in our system and what actions each one can perform.
 
-![Use Case Diagram](mrv_use_case_diagram.png)
+![Use Case Diagram](https://github.com/KhotsofalangTsunyane/mrv-project/blob/master/mrv_use_case_diagram.png)
 
 *Figure 1: Use case diagram showing the complete MRV system*
 
